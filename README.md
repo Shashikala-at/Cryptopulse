@@ -1,70 +1,122 @@
-# Getting Started with Create React App
+# Cryptopulse – Cryptocurrency Tracker
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+Cryptopulse is a React-based cryptocurrency tracking application that provides real-time market information, interactive price charts, and a personalized watchlist. It helps users explore cryptocurrency prices, monitor market movements, and view individual coin statistics through a clean dashboard.
 
-## Available Scripts
+## Features
 
-In the project directory, you can run:
+- **Live Market Data:** View cryptocurrency prices and market statistics.
+- **Top 50 Cryptocurrencies:** Browse leading cryptocurrencies ranked by market capitalization.
+- **Interactive Price Charts:** Explore historical price movements across 1D, 7D, 30D, and 1Y periods.
+- **Coin Details:** View individual cryptocurrency information, including price, market cap, trading volume, and supply statistics.
+- **Search Functionality:** Find cryptocurrencies by name.
+- **Watchlist:** Add or remove favourite cryptocurrencies.
+- **Market Overview:** View market statistics and daily price movements.
+- **Sorting:** Organize cryptocurrencies using available sorting options.
 
-### `npm start`
+## Tech Stack
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+**Frontend**
+- React.js
+- JavaScript
+- HTML5
+- CSS3
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+**Libraries**
+- Axios – API requests
+- Recharts – Interactive charts
+- React Scripts – Development and production builds
 
-### `npm test`
+**API**
+- CoinGecko Public API – Cryptocurrency market data and historical prices
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+## Getting Started
 
-### `npm run build`
+### Prerequisites
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+- Node.js
+- npm
+- Git
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+### Installation
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+1. Clone the repository:
 
-### `npm run eject`
+   ```bash
+   git clone https://github.com/Shashikala-at/Cryptopulse.git
+   ```
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
+2. Navigate to the project directory:
 
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+   ```bash
+   cd Cryptopulse
+   ```
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
+3. Install dependencies:
 
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
+   ```bash
+   npm install
+   ```
 
-## Learn More
+4. Start the development server:
 
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
+   ```bash
+   npm start
+   ```
 
-To learn React, check out the [React documentation](https://reactjs.org/).
+5. Open the application:
 
-### Code Splitting
+   ```text
+   http://localhost:3000
+   ```
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
+## API Integration
 
-### Analyzing the Bundle Size
+Cryptopulse uses the CoinGecko Public API to retrieve cryptocurrency market information and historical price data.
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
+API documentation: https://docs.coingecko.com/
 
-### Making a Progressive Web App
+The application uses API data to display market prices, cryptocurrency details, and historical charts.
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
+**Note:** Public API availability and request limits may affect data loading.
 
-### Advanced Configuration
+## Production Build
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
+To create an optimized production build, run:
 
-### Deployment
+```bash
+npm run build
+```
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
+The generated production files are stored in the `build` directory.
 
-### `npm run build` fails to minify
+## Project Structure
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+```text
+Cryptopulse/
+├── public/
+├── src/
+│   ├── App.js
+│   ├── App.css
+│   ├── index.js
+│   └── setupProxy.js
+├── .gitignore
+├── package.json
+└── README.md
+```
+
+## Future Improvements
+
+- Cryptocurrency news integration
+- Advanced portfolio tracking
+- Price alerts and notifications
+- Additional market analytics
+
+## Author
+
+**Shashikala A T**
+
+- GitHub: https://github.com/Shashikala-at
+
+---
+
+If you find this project useful, feel free to explore the repository and share your feedback.
