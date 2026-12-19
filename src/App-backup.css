@@ -1,0 +1,88 @@
+body {
+  background-color: #0b0c10;
+  color: #fff;
+  font-family: "Poppins", sans-serif;
+  margin: 0;
+  padding: 0;
+  text-align: center;
+}
+
+.title {
+  margin-top: 20px;
+  color: #66fcf1;
+  font-size: 2.5rem;
+}
+
+.search {
+  width: 60%;
+  padding: 10px;
+  margin: 20px auto;
+  border: none;
+  border-radius: 10px;
+  font-size: 1rem;
+  text-align: center;
+}
+
+.coin-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 20px;
+  padding: 20px;
+}
+
+.coin-card {
+  background: #1f2833;
+  border-radius: 15px;
+  padding: 15px;
+  box-shadow: 0 4px 15px rgba(102, 252, 241, 0.2);
+  transition: transform 0.2s;
+}
+
+.coin-card:hover {
+  transform: scale(1.05);
+}
+
+.coin-img {
+  width: 60px;
+  height: 60px;
+}
+
+.price {
+  font-size: 1.2rem;
+  color: #66fcf1;
+}
+
+.symbol {
+  color: #c5c6c7;
+}
+
+.change {
+  font-weight: bold;
+}
+
+.positive {
+  color: #00ff99;
+}
+
+.negative {
+  color: #ff5555;
+}
+
+.fav-btn {
+  margin-top: 10px;
+  background: #45a29e;
+  color: #fff;
+  border: none;
+  padding: 8px 15px;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.fav-btn:hover {
+  background: #66fcf1;
+  color: #0b0c10;
+}
+
+.favorite {
+  border: 2px solid #66fcf1;
+}
